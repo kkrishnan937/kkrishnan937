@@ -1,124 +1,76 @@
 <p align="center">
-  <img src="assets/profile-header.svg" width="100%" alt="Kailas Krishnan. Business analysis, data and systems. Turning business questions into clear requirements and connecting decisions to evidence." />
+  <img src="assets/header.svg" width="100%" alt="Kailas Krishnan, Business Analyst. I turn unclear business problems into requirements teams can build, and prove they work." />
 </p>
 
 <p align="center">
-  <a href="https://kkrishnan937.github.io/"><img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-0F766E?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white" alt="Explore my portfolio" /></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/kailas-krishnan/"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-2563EB?style=for-the-badge" alt="Connect on LinkedIn" /></a>
+  <a href="https://kkrishnan937.github.io/"><img src="assets/btn-portfolio.svg" height="46" alt="Portfolio" /></a>&nbsp;
+  <a href="https://kkrishnan937.github.io/assets/Kailas_Krishnan_Resume.pdf"><img src="assets/btn-resume.svg" height="46" alt="Resume" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/kailas-krishnan/"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:krishnankailas44@gmail.com"><img src="assets/btn-email.svg" height="46" alt="Email" /></a>
 </p>
+
+<br />
+
+## 👋 About me
+
+I'm a **Business Analyst with 5+ years** across startup product, enterprise SAP and client-services teams. I started as a developer, moved into systems and business analysis, and now write the requirements, process maps and acceptance tests that keep engineering teams building the right thing.
+
+- 🔭 **Now:** Business Analyst at **Zyne AI**, defining requirements and the Azure DevOps backlog for an AI-powered engineering mentorship platform
+- 📈 **Impact:** cut order-processing time by **~20%** through SAP Order-to-Cash analysis at Premier Office Equipment
+- 🎓 **Education:** Graduate Certificate in Data Analytics for Business, St. Clair College (GPA 3.8)
+- 📍 **Location:** Saskatoon, Canada, open to relocation
 
 <p align="center">
-  <a href="#about">About</a> &nbsp; / &nbsp;
-  <a href="#featured-work">Featured work</a> &nbsp; / &nbsp;
-  <a href="#data-projects">Data projects</a> &nbsp; / &nbsp;
-  <a href="#toolkit">Toolkit</a>
+  <img src="assets/timeline.svg" width="100%" alt="Career timeline: Frontend Developer 2016 to 2018, Systems Analyst 2018 to 2021, Business Analyst 2021 to 2022, Graduate Certificate 2023 to 2025, Business Analyst at Zyne AI 2025 to now." />
 </p>
 
-## About
-
-I'm a **Business Analyst based in Saskatoon, Canada**, interested in how business processes, data and software fit together.
-
-I work with requirements, user stories, process and data modelling, and UAT. My hands-on projects in SQL, cloud infrastructure and application delivery help me understand the systems behind the requirements.
-
-> “The important and difficult job is never to find the right answers; it is to find the right questions!”
->
-> **Peter Drucker**
-
-## Featured work
-
-Two independent case studies showing how I move from an unclear problem to a reviewable decision.
+## 📂 Featured case studies
 
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://kkrishnan937.github.io/shopstack.html"><img src="assets/card-shopstack.svg" width="100%" alt="ShopStack case study: 37 acceptance criteria traced to tests, 9 of 9 release 1 test groups passed, 11 business rules." /></a>
 
-#### 01 &nbsp; / &nbsp; BUSINESS &amp; SYSTEMS ANALYSIS
+**ShopStack: e-commerce cart.** Discovery, gap analysis, requirements, wireframes, traceability and UAT for a missing cart journey.
 
-### ShopStack
-**Making the cart journey clear and testable**
-
-Investigated a missing cart-review journey and connected business rules, acceptance criteria and process models to a working cart-viewing slice.
-
-**Explore:** discovery · requirements · wireframes · traceability · acceptance evidence
-
-**Evidence:** 9 planned test families and 6 supplemental checks passed locally and in CI. Another 28 planned families remain not run; independent customer UAT and business sign-off are outstanding.
-
-**[Read the case study ↗](https://kkrishnan937.github.io/shopstack.html)**
-
-[BA artifacts](https://github.com/kkrishnan937/shopstack-ba-portfolio) &nbsp; · &nbsp; [Application source](https://github.com/kkrishnan937/shopstack)
-
+<sub>[Case study](https://kkrishnan937.github.io/shopstack.html) · [BA artifacts](https://github.com/kkrishnan937/shopstack-ba-portfolio)</sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://kkrishnan937.github.io/municipal.html"><img src="assets/card-municipal.svg" width="100%" alt="Municipal enquiry case study: the AI model sorted 22 of 29 clear cases versus 7 for keyword rules, but sent only 4 of 9 unclear cases to a person versus 7. Recommendation: don't deploy." /></a>
 
-#### 02 &nbsp; / &nbsp; AI USE-CASE &amp; DATA READINESS
+**Municipal enquiries: AI readiness.** Process maps, RACI, options analysis and a go/no-go test with a safeguard set upfront.
 
-### Municipal Enquiries
-**Testing whether AI supports a sound decision**
-
-Examined enquiry handling, compared improvement options and assessed a local model against keyword rules using 38 synthetic examples.
-
-**Explore:** process maps · options · data readiness · evaluation · recommendation
-
-**Decision:** the model improved clear-case classification but missed too many cases needing review. The recommendation was against operational rollout of either tested method.
-
-**[Read the case study ↗](https://kkrishnan937.github.io/municipal.html)**
-
-[Assessment and evidence](https://github.com/kkrishnan937/municipal-enquiry-ai-assessment)
-
+<sub>[Case study](https://kkrishnan937.github.io/municipal.html) · [Assessment and evidence](https://github.com/kkrishnan937/municipal-enquiry-ai-assessment)</sub>
 </td>
 </tr>
 </table>
 
-<sub>These are independent learning projects with simulated stakeholders, not client engagements. AI assisted with role-play, research, drafting, code and testing; the municipal data is synthetic. Project pages distinguish my decisions, executed checks and evidence limitations. No production release or measured business benefits are claimed.</sub>
+<sub>Independent portfolio projects with scenario-based stakeholders and synthetic data.</sub>
 
-## How I approach the work
-
-| Understand the problem | Make it reviewable | Check the evidence |
-| :--- | :--- | :--- |
-| Explore the current process, needs and gaps | Define rules, stories and acceptance criteria | Connect requirements to checks and results |
-| Clarify stakeholders and decision rights | Use process maps, data models and wireframes | Record limitations and unresolved decisions |
-
-## Data projects
-
-| Project | Focus | Explore |
-| :--- | :--- | :--- |
-| **Toronto Apartment Evaluation** | Group analysis, modelling and a shared Tableau dashboard | [View project ↗](https://github.com/kkrishnan937/Toronto-apartment-data-analysis) |
-| **Data Analyst Job Market** | Five PostgreSQL queries exploring advertised salaries and skill demand | [View SQL ↗](https://github.com/kkrishnan937/SQL_PROJECT_DATA_ANALYSIS) |
-| **Australian Car Listings** | MySQL exploration of listing prices, fuel types and an experimental value score | [View analysis ↗](https://github.com/kkrishnan937/australian-car-market-sql-analysis) |
-
-<sub>Toronto is a shared group project; the dashboard is hosted on a teammate's account. The job-market learning project still needs dataset attribution and saved results. Car-listing prices are asking prices; the value score is exploratory.</sub>
-
-## Toolkit
-
-**Analysis &amp; collaboration**
-
-<p>
-  <img src="https://img.shields.io/badge/SQL-0F766E?style=flat-square" alt="SQL" />
-  <img src="https://img.shields.io/badge/PostgreSQL-0F766E?style=flat-square" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MySQL-0F766E?style=flat-square" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Power_BI-0F766E?style=flat-square" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Excel-0F766E?style=flat-square" alt="Excel" />
-  <img src="https://img.shields.io/badge/Jira-0F766E?style=flat-square" alt="Jira" />
-  <img src="https://img.shields.io/badge/Postman-0F766E?style=flat-square" alt="Postman" />
-</p>
-
-**Technical learning**
-
-<p>
-  <img src="https://img.shields.io/badge/AWS-334155?style=flat-square" alt="AWS" />
-  <img src="https://img.shields.io/badge/Docker-334155?style=flat-square" alt="Docker" />
-  <img src="https://img.shields.io/badge/Kubernetes-334155?style=flat-square" alt="Kubernetes" />
-  <img src="https://img.shields.io/badge/Terraform-334155?style=flat-square" alt="Terraform" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-334155?style=flat-square" alt="GitHub Actions" />
-</p>
-
----
+## 📊 Data projects
 
 <p align="center">
-  <b>Business context &nbsp; → &nbsp; Clear requirements &nbsp; → &nbsp; Evidence-based decisions</b>
-  <br /><br />
-  <a href="https://kkrishnan937.github.io/">Explore my portfolio</a>
-  &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/kailas-krishnan/">Connect on LinkedIn</a>
+  <a href="https://github.com/kkrishnan937/Toronto-apartment-data-analysis"><img src="assets/data-toronto.svg" width="32%" alt="Toronto Apartments: 15,000+ building evaluations by ward. Python and Tableau." /></a>
+  <a href="https://github.com/kkrishnan937/SQL_PROJECT_DATA_ANALYSIS"><img src="assets/data-jobs.svg" width="32%" alt="Data Analyst Job Market: most in-demand and best-paid skills. PostgreSQL." /></a>
+  <a href="https://github.com/kkrishnan937/australian-car-market-sql-analysis"><img src="assets/data-cars.svg" width="32%" alt="Australian Car Listings: pricing by brand, age and fuel type. MySQL." /></a>
+</p>
+
+## 🧰 Toolkit
+
+<p align="center">
+  <img src="assets/toolkit.svg" width="100%" alt="Toolkit. Business analysis: elicitation, BRD/FRD, user stories and acceptance criteria, use cases, As-Is/To-Be mapping, gap and impact analysis, traceability, UAT, defect management, Agile/Scrum. Data and tools: SQL Server, PostgreSQL, MySQL, Excel, Power BI, Tableau, Python, SAP SD/Order-to-Cash, Azure DevOps, Jira, Confluence, Postman and REST APIs. Technical background: AWS, Docker, Kubernetes, Terraform, GitHub Actions, HTML/CSS/JavaScript." />
+</p>
+
+## 🏅 Certifications & education
+
+<p align="center">
+  <a href="https://learn.microsoft.com/en-us/users/kailaskrishnanrs-6589/credentials/certification/ai-transformation-leader?tab=credentials-tab"><img src="assets/certs.svg" width="100%" alt="Certifications: Microsoft Certified AI Transformation Leader; CBAP Exam Preparation, 35 IIBA PDUs; AWS Certified Solutions Architect Associate; Certified Kubernetes Administrator. Education: Graduate Certificate in Data Analytics for Business, St. Clair College, GPA 3.8; B.Tech Computer Science, University of Kerala." /></a>
+</p>
+
+<p align="center"><sub>Click the card to verify the Microsoft credential.</sub></p>
+
+<br />
+
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="Business context, then clear requirements, then evidence-based decisions." />
 </p>
