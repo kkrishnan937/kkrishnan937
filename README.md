@@ -18,7 +18,6 @@ I'm a **Business Analyst with 5+ years** across startup product, enterprise SAP 
 - 🔭 **Now:** Business Analyst at **Zyne AI**, defining requirements and the Azure DevOps backlog for an AI-powered engineering mentorship platform
 - 📈 **Impact:** cut order-processing time by **~20%** through SAP Order-to-Cash analysis at Premier Office Equipment
 - 🎓 **Education:** Graduate Certificate in Data Analytics for Business, St. Clair College (GPA 3.8)
-- 📍 **Location:** Saskatoon, Canada, open to relocation
 
 <p align="center">
   <img src="assets/timeline.svg" width="100%" alt="Career timeline: Frontend Developer 2016 to 2018, Systems Analyst 2018 to 2021, Business Analyst 2021 to 2022, Graduate Certificate 2023 to 2025, Business Analyst at Zyne AI 2025 to now." />
