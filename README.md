@@ -13,14 +13,14 @@
 
 ## 👋 About me
 
-I'm a **Business Analyst with 5+ years** across startup product, enterprise SAP and client-services teams. I started as a developer, moved into systems and business analysis, and now write the requirements, process maps and acceptance tests that keep engineering teams building the right thing.
+I'm a **Business Analyst with 5+ years** across startup product, enterprise SAP and client-services teams. I started as a developer, moved into systems and business analysis, and write the requirements, process maps and acceptance tests that keep engineering teams building the right thing.
 
-- 🔭 **Now:** Business Analyst at **Zyne AI**, defining requirements and the Azure DevOps backlog for an AI-powered engineering mentorship platform
-- 📈 **Impact:** cut order-processing time by **~20%** through SAP Order-to-Cash analysis at Premier Office Equipment
+- 🔭 **Zyne AI** (Jul 2025 – Oct 2026) · As a Business Analyst, I defined requirements and the Azure DevOps backlog for an AI-powered engineering mentorship platform
+- 📈 **Premier Office Equipment Co.** (Nov 2021 – Feb 2023) · As a Business Systems Analyst, I helped cut order-processing time by **~20%** through SAP Order-to-Cash analysis
 - 🎓 **Education:** Graduate Certificate in Data Analytics for Business, St. Clair College (GPA 3.8)
 
 <p align="center">
-  <img src="assets/timeline.svg" width="100%" alt="Career timeline: Frontend Developer 2016 to 2018, Systems Analyst 2018 to 2021, Business Analyst 2021 to 2022, Graduate Certificate 2023 to 2025, Business Analyst at Zyne AI 2025 to now." />
+  <img src="assets/timeline.svg" width="100%" alt="Career timeline. Frontend Developer at Oval Infosec Consulting LLP, Mar 2016 – Oct 2018. Systems Analyst at Quinoid Business Solutions, Dec 2018 – Aug 2021. Business Systems Analyst at Premier Office Equipment Co., Nov 2021 – Feb 2023. Business Analyst at Zyne AI, Jul 2025 – Oct 2026. Graduate Certificate at St. Clair College, 2023 – 2025." />
 </p>
 
 ## 📂 Featured case studies
