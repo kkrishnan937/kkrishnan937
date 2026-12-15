@@ -15,8 +15,9 @@
 
 I'm a **Business Analyst with 5+ years** across startup product, enterprise SAP and client-services teams. I started as a developer, moved into systems and business analysis, and write the requirements, process maps and acceptance tests that keep engineering teams building the right thing.
 
-- 🔭 **Zyne AI** (Jul 2025 – Oct 2026) · As a Business Analyst, I defined requirements and the Azure DevOps backlog for an AI-powered engineering mentorship platform
-- 📈 **Premier Office Equipment Co.** (Nov 2021 – Feb 2023) · As a Business Systems Analyst, I helped cut order-processing time by **~20%** through SAP Order-to-Cash analysis
+- 🔭 **Zyne AI** (Jul 2025 – Oct 2026) · As a contract Business Analyst, I owned requirements for three interview workflows that reached beta on time, and cut mid-sprint clarification questions by **~30%**
+- 📈 **Premier Office Equipment Co.** (Nov 2021 – Feb 2023) · As a Business Systems Analyst, I cut order-processing time by **~20%** and saved two managers **6–8 hours a week** with a Power BI order-to-cash dashboard
+- 🧾 **Quinoid Business Solutions** (Dec 2018 – Aug 2021) · As a Systems Analyst, I stopped recurring errors on **40–60 invoices a month** by tracing them in SQL Server
 - 🎓 **Education:** Graduate Certificate in Data Analytics for Business, St. Clair College (GPA 3.8)
 
 <p align="center">
